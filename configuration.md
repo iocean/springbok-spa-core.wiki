@@ -4,7 +4,6 @@
     'use-strict';
     
     // Déclaration de la dépendance
-
     let app = angular.module('app', 'springbok.core');
     
     app.run(['endpoints', 'enums', 'pagination', function (endpoints, session, enums, pagination) {
